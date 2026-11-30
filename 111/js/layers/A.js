@@ -20,7 +20,7 @@ addLayer("A", {
     baseResource: "points", // Name of resource prestige is based on
     baseAmount() {return player.points}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent: n(0.5), // Prestige currency exponent
+    exponent: n(80.60), // Prestige currency exponent
     gainExp() {// Calculate the exponent on main currency from bonuses
         return n(1)
     },
