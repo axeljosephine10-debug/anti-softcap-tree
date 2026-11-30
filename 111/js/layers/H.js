@@ -39,7 +39,7 @@ addLayer("H", {
         return exp
     },
     base() {
-        let b = n('e3.15e7')
+        let b = n('e3.15e4')
         if(player.H.points.gte(15)) b=n(10)
         return b
     }, 
