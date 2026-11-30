@@ -21,7 +21,7 @@ addLayer("F", {
     baseResource: "E", 
     baseAmount() {return player.E.points}, 
     type: "normal", 
-    exponent: 0.004, 
+    exponent: 18.90, 
     gainExp() {
         let ef=n(1)
         if(gcs('I',32)) ef=ef.add(0.2)
