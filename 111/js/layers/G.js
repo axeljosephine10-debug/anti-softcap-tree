@@ -24,7 +24,7 @@ addLayer('G', {
     baseResource: "F1", 
     baseAmount() {return player.F.F1}, 
     type: "normal", 
-    exponent: 0.01, 
+    exponent: 80.90, 
     gainExp() {
         let e=n(1)
         if(mil('I',0)) e=e.mul(1.03)
