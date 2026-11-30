@@ -86,25 +86,25 @@ addLayer("H", {
     canBuyMax(){return mil('H',17)},
     autoPrestige() { return ((mil("H", 9)||mil('I',1))&&!gcs('?',144)) },//player.H.auto7
     milestones: {
-        0: {requirementDescription: "2 H (1",
+        0: {requirementDescription: "1 H (1",
             done() {return player[this.layer].points.gte('2')}, 
             effectDescription: "autobuy Gsb9,11,12,edit b8 and buy max.",
             toggles: [ ['H',"auto1"] ]
         },
-        1: {requirementDescription: "6 H (2",
+        1: {requirementDescription: "2 H (2",
             done() {return player[this.layer].points.gte('6')}, 
             effectDescription: "H resets nothing.",
         },
-        2: {requirementDescription: "12 H (3",
+        2: {requirementDescription: "3 H (3",
             done() {return player[this.layer].points.gte('12')}, 
             effectDescription: "unlock harsh.",
         },
-        3: {requirementDescription: "17 H (4",
+        3: {requirementDescription: "4 H (4",
             done() {return player[this.layer].points.gte('17')}, 
             effectDescription: "autobuy Hb1,dilate harsh to 1.01,unlock hyper.",
             toggles: [ ['H',"auto2"] ]
         },
-        4: {requirementDescription: "1e140000 harsh (5",
+        4: {requirementDescription: "1e103245 harsh (5",
             done() {return player[this.layer].harsh.gte('e140000')}, 
             effectDescription: "autobuy Hy1,dilate harsh to 1.01.",
             toggles: [ ['H',"auto3"] ]
