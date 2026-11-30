@@ -587,7 +587,7 @@ addLayer('G', {
         },
         71: {
             title:'G31',
-            description: "Gsb1 base x1.1,Gs eff exp +0.4.",         
+            description: "Gsb1 base x1000000,Gs eff exp +0.4.",         
             cost:n('1e428'),//1e432
             currencyLocation() {return player[this.layer]}, 
             currencyDisplayName: "Gs",
