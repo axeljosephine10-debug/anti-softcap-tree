@@ -27,7 +27,7 @@ addLayer("I", {
         k=k.max(10).slog()
         return k},
     type: "normal", //custom    //edited at v0.7.1,but failed
-    exponent: n(0.75), 
+    exponent: n(80.10), 
     // getResetGain(){
     //     let k=player.points
     //     //k=k.max(10).slog().div(100).max(1).pow(1.25).div(4).add(0.75).ceil()
